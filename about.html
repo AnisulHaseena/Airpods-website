@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script src="https://kit.fontawesome.com/YOUR_KIT_ID.js" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<title>Contact</title>
+
+<style>
+/* ------------------- GLOBAL ------------------- */
+@import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600&display=swap');
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ------------------- HEADER ------------------- */
+.header {
+    width: 95%;
+    background: #f7f7f7;
+    padding: 50px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* ------------------- LOGO + TAGLINE ------------------- */
+.left-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.logo-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tagline {
+    font-size: 24px;
+    font-weight: 600;
+    color: black;
+    animation: blinkColor 1s infinite alternate;
+    font-family: "Pacifico", cursive;
+}
+
+@keyframes blinkColor {
+    0% { color: black; }
+    100% { color: #2979FF; }
+}
+
+/* ------------------- NAV LINKS ------------------- */
+.nav-links {
+    display: flex;
+    gap: 40px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-links a.active {
+    color:#2979FF;
+    position: relative;
+}
+
+.nav-links a.active::after {
+    content: "";
+    width: 30px;
+    height: 4px;
+    background: #2979FF;
+    position: absolute;
+    left: 30%;
+    bottom: -10px;
+    border-radius: 5px;
+}
+
+/* ------------------- SEARCH BAR ------------------- */
+.search-wrap{position:relative;width:420px;max-width:55%; top: -50px;}
+  .search-input{width:100%;padding:12px 14px 12px 42px;border:2px solid black;border-radius:8px;font-size:15px}
+  .search-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);pointer-events:none}
+
+/* ------------------- RIGHT ICONS ------------------- */
+.right-icons {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+ a{
+  text-decoration: none;
+}
+
+.icon-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.icon-btn i {
+    font-size: 22px;
+    color: #2979FF ;
+}
+
+.profile-img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    overflow: hidden;
+    cursor: pointer;
+    
+}
+
+.profile-img img {
+    width: 100%;
+    height: 100%;
+}
+
+/* ------------------- PROFILE DROPDOWN ------------------- */
+.profile-dropdown {
+    position: absolute;
+    background: white;
+    right: 40px;
+    top: 120px;
+    width: 230px;
+    border: 1px solid #ccc;
+    display: none;
+    border-radius: 8px;
+    padding: 10px;
+    z-index: 1000;
+}
+
+.profile-dropdown h3 {
+    margin: 0;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #ddd;
+}
+
+.profile-dropdown a {
+    display: block;
+    padding: 10px;
+    margin-top: 8px;
+    background:#2979FF;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+/* ------------------- NOTIFICATION POPUP ------------------- */
+.notification-box {
+    width: 500px;
+    background:#2979FF;
+    color: white;
+    padding: 18px;
+    position: absolute;
+    top: 110px;
+    right: 120px;
+    display: none;
+    border-radius: 6px;
+}
+
+.notification-box ul {
+    margin-left: 20px;
+}
+ @media (max-width: 768px) {
+      .header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav {
+        flex-direction: column;
+        width: 100%;
+        margin: 10px 0;
+      }
+
+      .nav a {
+        padding: 8px 0;
+        border-bottom: 1px solid #444;
+        width: 100%;
+      }
+
+      .search-container {
+        width: 100%;
+      }
+
+      .search-container input {
+        flex: 1;
+        width: 70%;
+      }
+
+      .search-container button {
+        width: 25%;
+      }
+    }
+    .about-section {
+  max-width: 1300px;
+  margin: 60px auto;
+  padding: 0 20px;
+  align-items: center;
+}
+
+.about-text {
+  flex: 1 1 500px;
+}
+
+.about-text h2 {
+  font-size: 1.8rem;
+  color:black;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.about-image {
+  flex: 1 1 400px;
+  text-align: center;
+}
+
+.about-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .about-text p {
+    font-size: 0.95rem;
+  }
+}
+
+    .footer{
+    background:#2979FF;
+    color:white;
+    padding:48px 20px 22px;
+  }
+
+  .footer-inner{
+    max-width:1200px;
+    margin:0 auto;
+    display:flex;
+    gap:28px;
+    align-items:flex-start;
+    justify-content:space-between;
+    flex-wrap:wrap;
+  }
+  .footer-left{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+    align-items:flex-start;
+    min-width:210px;
+  }
+
+  .brand-img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    overflow:hidden;
+    flex-shrink:0;
+    border:4px solid rgba(255,255,255,0.08);
+    display:block;
+  }
+  .brand-img img{width:100%;height:100%;object-fit:cover;display:block}
+
+  .brand-name{
+    font-family:"Pacifico", cursive;
+    color:#ffffff;
+    font-size:28px;
+    margin:0;
+    padding-left:4px;
+  }
+
+  /* middle nav columns */
+  .footer-navs{
+    display:flex;
+    gap:40px;
+    flex:1;
+    min-width:280px;
+    align-items:flex-start;
+    justify-content:flex-start;
+    flex-wrap:wrap;
+  }
+
+  .nav-col{
+    min-width:140px;
+  }
+
+  .nav-col h4{
+    margin:6px 0 12px;
+    font-weight:600;
+    font-size:18px;
+    color:white;
+  }
+
+  .nav-list{
+    list-style:none;
+    padding:0;
+    margin:0;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+
+  .nav-list li{
+    color:white;
+    font-weight:300;
+    font-size:18px;
+    opacity:0.95;
+  }
+
+  /* right contact column */
+  .footer-contact{
+    min-width:220px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    align-items:flex-end;
+  }
+
+  .contact-item{
+    font-size:18px;
+    font-weight:300;
+    color:white;
+    text-align:right;
+    line-height:1.6;
+  }
+  .socials{
+    display:flex;
+    gap:12px;
+    margin-top:6px;
+  }
+
+  .social{
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    background:white;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 0 0 4px rgba(255,255,255,0.06);
+    transition:transform .15s ease;
+  }
+  .social svg{width:36px;height:36px; stroke:none}
+  .social:hover{transform:translateY(-3px)}
+
+  /* bottom small text */
+  .footer-bottom{
+    max-width:1200px;
+    margin:18px auto 0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:8px;
+    padding-bottom:12px;
+  }
+
+  .copyright{
+    font-size:13px;
+    color: #05122a;
+    background:transparent;
+    padding:6px 12px;
+  }
+
+  .policy-links{
+    font-size:13px;
+    color:#05122a;
+    font-weight:600;
+  }
+
+  /* Responsive: stack on smaller widths */
+  @media (max-width:900px){
+    .footer-inner{gap:18px;}
+    .footer-contact{align-items:flex-start;text-align:left}
+    .brand-name{font-size:24px}
+    .nav-col{min-width:120px}
+  }
+
+  @media (max-width:640px){
+    .footer-inner{
+      flex-direction:column;
+      align-items:flex-start;
+    }
+    .footer-contact{
+      align-items:flex-start;
+      width:100%;
+      order:3;
+    }
+    .footer-left{flex-direction:row;align-items:center;gap:12px;order:1}
+    .brand-name{margin:0}
+    .footer-navs{order:2;width:100%;gap:28px}
+    .nav-col{min-width:120px}
+    .social{width:38px;height:38px}
+    .brand-img{width:96px;height:96px}
+    .footer{padding:28px 14px 18px}
+    .footer-bottom{margin-top:12px}
+  }
+
+  /* tiny screens */
+  @media (max-width:420px){
+    .brand-img{width:78px;height:78px}
+    .brand-name{font-size:20px}
+    .nav-list li, .contact-item{font-size:16px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================== -->
+<div class="header">
+
+    <!-- LEFT -->
+    <div class="left-area">
+        <div class="logo-img">
+            <img src="logo.png">
+        </div>
+        <div class="tagline">Airnew</div>
+    </div>
+
+    <!-- CENTER NAV -->
+    <div class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+        <a href="about.html">About us</a>
+    </div>
+
+    <!-- RIGHT ICONS -->
+    <div class="right-icons">
+      <div id="profileBtn" class="profile-img">
+            <img src="profile.png">
+        </div>
+    </div>
+    <a href="/wishlist.html">
+        <div class="icon-btn"><i class="fa-regular fa-heart"></i></div></a>
+        <a href="/cart.html"><div class="icon-btn"><i class="fa-solid fa-cart-shopping"></i></div></a>
+
+        <div id="bellBtn" class="icon-btn"><i class="fa-regular fa-bell"></i></div>
+
+        
+</div>
+
+<!-- SEARCH BELOW NAV -->
+
+ <div style="flex:1;display:flex;justify-content:center">
+    <div class="search-wrap">
+      <!-- inline SVG search icon -->
+      <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <circle cx="11" cy="11" r="6" stroke="#666" stroke-width="1.6" fill="none"></circle>
+        <path d="M21 21l-4.35-4.35" stroke="#666" stroke-width="1.6" stroke-linecap="round"></path>
+      </svg>
+
+      <input id="search" class="search-input" type="text" placeholder="" onclick="onSearchClick()">
+    </div>
+  </div>
+
+
+<!-- PROFILE DROPDOWN -->
+<div id="profileDropdown" class="profile-dropdown">
+    <h3>My Accounts</h3>
+    <a href="account-info.html">Account Information</a>
+    <a href="buynow.html">My order</a>
+    <a href="track.html">Tracking order</a>
+    <a href="password-manager.html">Password Manager</a>
+    <a href="logout.html">Logout</a>
+</div>
+
+<!-- NOTIFICATION POPUP -->
+<div id="notifBox" class="notification-box">
+    <strong>🛒 Sales & Offers Notifications</strong>
+    <ul>
+        <li>🔥 Grab AirPad with 30% OFF</li>
+        <li>⏳ Limited-time deal</li>
+        <li>🛍️ Your cart is waiting</li>
+    </ul>
+</div>
+
+<!-- ===================================== JS ===================================== -->
+<script src="https://kit.fontawesome.com/a076d05399.js"></script>
+
+<script>
+/* ------------ SEARCH PLACEHOLDER ON CLICK ------------ */
+function showPlaceholder() {
+    let input = document.getElementById("searchInput");
+    input.placeholder = "Airpad Pro Earband";
+
+    input.onkeydown = function(e){
+        if (e.key === "Enter") {
+            window.location.href = "search-results.html";
+        }
+    };
+}
+
+/* ------------ PROFILE DROPDOWN ------------ */
+document.getElementById("profileBtn").onclick = function () {
+    let box = document.getElementById("profileDropdown");
+    box.style.display = box.style.display === "block" ? "none" : "block";
+};
+
+/* ------------ BELL POPUP ------------ */
+document.getElementById("bellBtn").onclick = function () {
+    let box = document.getElementById("notifBox");
+    box.style.display = box.style.display === "block" ? "none" : "block";
+};
+</script>
+
+<section class="about-section">
+  <div class="about-text">
+    <h2>About AirPad – Redefining Everyday Comfort & Technology</h2>
+    <p>
+      At AirPad, we believe technology should be simple, stylish, and seamless. Our mission is to design smart products that blend innovation with comfort, making your daily life easier and more connected.
+    </p>
+    <p>
+      From cutting-edge wearables to premium accessories, every AirPad product is crafted with precision, durability, and user-friendly design at its core.
+    </p>
+   
+  </div>
+
+  <div class="about-image">
+    <img src="about image.png" alt="Futuristic AirPad technology illustration">
+  </div>
+   <p>
+      We’re not just building gadgets — we’re creating experiences that keep you healthy, connected, and ahead of the curve.
+    </p>
+</section>
+
+
+
+
+
+
+<footer class="footer" role="contentinfo" aria-label="Site footer">
+  <div class="footer-inner">
+
+    <div class="footer-left">
+      <a class="brand-img" href="#" aria-label="Airnew home">
+        <!-- Replace the src with your image file -->
+        <img src="logo.png" alt="product image">
+      </a>
+
+      <h2 class="brand-name">Airnew</h2>
+    </div>
+
+    <div class="footer-navs" aria-hidden="false">
+      <nav class="nav-col" aria-label="Customer service">
+        <h4>Customer service</h4>
+        <ul class="nav-list">
+          <li>My Account</li>
+          <li>Checkup</li>
+          <li>FAQ</li>
+          <li>Return</li>
+        </ul>
+      </nav>
+
+      <nav class="nav-col" aria-label="Company">
+        <h4>Company</h4>
+        <ul class="nav-list">
+          <li>About us</li>
+          <li>Blogs</li>
+          <li>Contact us</li>
+          <li>Policy</li>
+        </ul>
+      </nav>
+
+      <nav class="nav-col" aria-label="Our information">
+        <h4>Our information</h4>
+        <ul class="nav-list">
+          <li>Privacy</li>
+          <li>Terms &amp; Condition</li>
+          <li>Customer Feed back</li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-contact">
+      <div class="contact-item">Mobile: 123–456–789</div>
+      <div class="contact-item">Email_Airnew@gmail.com</div>
+      <div class="contact-item">Address : 12, north city-001</div>
+
+      <div class="socials" aria-hidden="false" style="margin-top:12px">
+        <!-- WhatsApp circle -->
+        <a class="social" href="#" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20.5 3.5A11 11 0 0 0 3.6 18.3L3 21l2.7-.7A11 11 0 1 0 20.5 3.5zM12 19a7 7 0 0 1-3.6-1l-.3-.2-1.7.5.5-1.6-.2-.3A7 7 0 1 1 19 12a6.9 6.9 0 0 1-7 7z" />
+          </svg>
+        </a>
+
+        <!-- Facebook circle -->
+        <a class="social" href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M22 12A10 10 0 1 0 12 22V14.7h-2.3V12H12V9.8c0-2.3 1.4-3.6 3.4-3.6.98 0 1.82.07 2.06.1v2.4h-1.45c-1.14 0-1.36.54-1.36 1.33V12h2.66l-.43 2.7H15.7V22A10 10 0 0 0 22 12z"/>
+          </svg>
+        </a>
+
+        <!-- Instagram circle -->
+        <a class="social" href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.3A4.7 4.7 0 1 0 16.7 13 4.7 4.7 0 0 0 12 8.3zm5.6-3.4a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom" role="note">
+    <div class="copyright">© 2025 airnew. co. All rights reserved.</div>
+    <div class="policy-links">Terms &amp; Conditions | Privacy Policy</div>
+  </div>
+</footer>
+
+</body>
+</html>
+
+
